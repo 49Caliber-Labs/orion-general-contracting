@@ -1,21 +1,19 @@
-# Orion General Contracting, Inc. — Website & GitHub Setup
+# Orion General Contracting, Inc. — Heavy-Civil & RF Field Validation Portal
 
-Static website scaffold for **Orion General Contracting, Inc.** (sister field-deployment and infrastructure partner to **49Caliber Labs**).
+[![Portal](https://img.shields.io/badge/Orion_Portal-Live_Site-0f172a.svg)](https://49caliber-labs.github.io/orion-general-contracting/)
+[![Sister R&D Lab](https://img.shields.io/badge/Sister_R%26D_Partner-49Caliber_Labs,_Inc.-0284c7.svg)](https://49caliber.com/orion-partner.html)
 
-## 3-Step Launch Checklist
-1. **Create the GitHub Repository:**
-   Under your `49Caliber-Labs` GitHub organization (or a new `Orion-General-Contracting` org), create a public repository named `orion-general-contracting` (or `orion-general-contracting.github.io` if launching its own custom domain).
-2. **Push This Folder:**
-   From `C:\Users\joelt\antigravity\BiteWindow-2026-10-19-73612\orion-website`:
-   ```powershell
-   git init -b main
-   git add .
-   git commit -m "Initial Orion General Contracting static portal"
-   git remote add origin https://github.com/49Caliber-Labs/orion-general-contracting.git
-   git push -u origin main
-   ```
-3. **Enable GitHub Pages & Cross-Link:**
-   - In the new repo: **Settings → Pages → Source: Deploy from a branch (`main` / `/root`)**.
-   - Once live (e.g., `https://49caliber-labs.github.io/orion-general-contracting/` or your custom Orion domain), share the URL so we can wire bidirectional `rel="noopener"` links in `49caliber-website/orion-partner.html` and add a matching Google Analytics stream (`gtag.js`).
-4. **CSLB Notice Before Bidding Regulated Construction:**
-   CSLB `#1004573` is currently listed as expired Sole Ownership (`06/30/2025`). Keep the compliance notice on `cslb-compliance.html` active until `Orion General Contracting, Inc.` receives its active corporate CSLB license + `$25,000` bond (`Form 13A-1h`) and `C-10` classification (`Form 13A-2`).
+Official corporate capabilities and regulatory transparency portal for **Orion General Contracting, Inc.** (`CA Corp #6187889` • Vallejo / Solano County, California), sister heavy-civil infrastructure and physical field-deployment partner to **[49Caliber Labs, Inc.](https://49caliber.com)**.
+
+---
+
+## Core Field & Pre-Construction Scope
+
+- **30-Year Infrastructure & Heavy-Civil Pedigree (`1995–Present`):** Commercial structural concrete, bulk earthwork, hillside/slope stabilization, deep excavation shoring, crane rigging, and high-security coastal/marine logistics.
+- **Active Sub-GHz RF Field Validation & Telemetry Deployment:** Off-grid solar mast rigging, dynamic canyon/coastal propagation mapping, real-time link-budget stress runs, and weatherproof sensor enclosure deployment in coordination with **49Caliber Labs, Inc.**
+- **Regulatory & Licensing Transparency:** Current California corporate standing and CSLB licensing status disclosures are maintained at [cslb-compliance.html](https://49caliber-labs.github.io/orion-general-contracting/cslb-compliance.html).
+
+## Links
+
+- **Orion General Contracting Portal:** [https://49caliber-labs.github.io/orion-general-contracting/](https://49caliber-labs.github.io/orion-general-contracting/)
+- **49Caliber Labs Partner Overview:** [https://49caliber.com/orion-partner.html](https://49caliber.com/orion-partner.html)

@@ -7,10 +7,10 @@ Official capabilities and field-infrastructure portal for **Orion General Contra
 
 ---
 
-## Core Field & Infrastructure Scope
+## Core Multi-Sector Field & Infrastructure Scope
 
-- **30-Year Heavy-Civil & Federal Rigging Pedigree (`1995–Present`):** Commercial structures, bulk earthwork, hillside/slope stabilization, deep excavation shoring, underground utilities, and supervising structural restoration, crane rigging, high-security marine logistics, and military/veteran workforce training on Alcatraz Island.
-- **Procore Superintendency & Safety Governance:** Procore Certified: Superintendent, 3M Fall Protection Competent Person, CFTT Grade I Concrete Technician, and EPA/HUD Certified Renovator.
+- **Multi-Sector Capital Builds & Executive Contracting (`1995–Present`):** 11+ years of general contracting P&L ownership alongside `$10M–$20M` industrial tilt-up cold storage (`86,000 SF`), industrial stainless process vessel rigging, zero-downtime `OSHPD` / `ICRA` healthcare facilities, 260-unit live-occupancy hospitality envelope remediation, custom architectural residences, DoD SkillBridge / National Park Service (NPS) program management, and federal historic preservation supervision.
+- **Procore Superintendency, Accredited Instruction & Safety Governance:** Procore Certified: Superintendent, ACI Accredited Course Instructor & Evaluator, CFTT Grade I Concrete Technician, Certified 3M Fall Protection Competent Person & Instructor, OSHA 30-Hour, Lean Construction, Journey-Level Carpenter (J.A.T.C.), and EPA/HUD Certified Renovator.
 - **Active Sub-GHz RF Field Validation & Turnkey Spine:** Off-grid `$260` solar/LiFePO4 rim repeater rigging, `$85` field tag validation, 50-ohm VNA antenna sweeps, `10 MHz–1.2 GHz` RX-only spectral profiling, and Mare Island / Carquinez marine AIS telemetry coupled with **49Caliber Labs, Inc.**
 
 ## Links

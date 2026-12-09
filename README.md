@@ -1,9 +1,9 @@
-# Orion General Contracting, Inc. — Field Infrastructure & Active RF Validation Portal
+# OrionGC — Orion General Contracting, Inc.
 
-[![Orion Portal](https://img.shields.io/badge/Orion_Portal-Live_Site-00F0FF.svg?labelColor=020617)](https://49caliber-labs.github.io/orion-general-contracting/)
+[![OrionGC Portal](https://img.shields.io/badge/OrionGC_Portal-Live_Site-00F0FF.svg?labelColor=020617)](https://49caliber-labs.github.io/orion-general-contracting/)
 [![Sister Software & RF Studio](https://img.shields.io/badge/Sister_R%26D_Studio-49Caliber_Labs,_Inc.-38BDF8.svg?labelColor=020617)](https://49caliber.com/)
 
-Official capabilities and field-infrastructure portal for **Orion General Contracting, Inc.** (`CA Corp #6187889` • Vallejo, California), operating as **Prong 03** of the unified Trident Architecture alongside sister software and Sub-GHz RF corporation **[49Caliber Labs, Inc.](https://49caliber.com)** (`CA C-Corp #B20260491034`).
+Official capabilities and field-infrastructure portal for **Orion General Contracting, Inc. (`OrionGC`)** (`CA Corp #6187889` • `CSLB #1004573` • `PO Box 44, Vallejo, CA 94590`), operating as **Prong 03** alongside sister software and Sub-GHz RF corporation **[49Caliber Labs, Inc.](https://49caliber.com)** (`CA C-Corp #B20260491034`).
 
 ---
 

@@ -1,0 +1,20 @@
+# Orion General Contracting, Inc. (OrionGC)
+
+> California General Engineering & Building Contractor (CA Corp #6187889 • CSLB #1004573) headquartered in Vallejo, CA (PO Box 44, Vallejo, CA 94590 — HUBZone). Sister physical-infrastructure and field-execution corporation to [49Caliber Labs, Inc.](https://49caliber.com/) (CA C-Corp #B20260491034).
+
+## Core Capabilities
+- **Commercial, Industrial & Heavy Civil ($10M–$20M Scope):** 86,000 SF tilt-up concrete cold-storage & warehouses, 55,000-gallon stainless process-vessel crane rigging, bulk earthwork, shoring, and underground civil utilities.
+- **Healthcare, Hospitality & Federal Preservation:** Zero-downtime OSHPD / ICRA healthcare containment, 260-unit live-occupancy hospitality envelope remediation, DoD SkillBridge & National Park Service (Alcatraz Island) structural restoration.
+- **Procore Superintendency & Safety Governance:** Led by Joel D. Threet Jr. — Procore Certified Superintendent, ACI Accredited Course Instructor & Evaluator, 3M Fall Protection Competent Person & Instructor, OSHA 30-Hour, and Journey-Level Carpenter (J.A.T.C.).
+- **Sub-GHz RF Field Validation & Marine Telemetry:** Field rigging and active propagation validation for 915 MHz LoRa solar canyon-rim repeaters, 50-ohm VNA antenna tuning (VSWR < 1.3:1), 10 MHz–1.2 GHz RX-only spectral sweeps, and Mare Island / Carquinez Strait VHF AIS + USGS hydrology stations.
+
+## Key Pages
+- [Overview & 6-Pillar Capabilities](https://oriongeneral.com/): Corporate credentials, leadership profile, field gallery, and turnkey spine with 49Caliber Labs.
+- [Multi-Sector Scope Matrix](https://oriongeneral.com/services.html): Detailed civil, industrial, OSHPD/ICRA, Procore superintendency, and RF deployment scope matrix.
+- [49Caliber Labs Sister Hub](https://49caliber.com/): Commercial mobile/desktop software, 915 MHz MeshMule-Core open-source LoRa telemetry, and RF hardware lab.
+
+## Direct Contact
+- **Founder & President:** Joel D. Threet Jr.
+- **Phone:** (541) 848-7050
+- **Email:** jthreet@49caliber.com
+- **Address:** PO Box 44, Vallejo, CA 94590

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://49caliber-labs.github.io/orion-general-contracting/sitemap.xml
+Sitemap: https://oriongeneral.com/sitemap.xml

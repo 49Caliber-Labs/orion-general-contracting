@@ -11,6 +11,7 @@
 ## Key Pages
 - [Overview & 6-Pillar Capabilities](https://oriongeneral.com/): Corporate credentials, leadership profile, field gallery, and turnkey spine with 49Caliber Labs.
 - [Multi-Sector Scope Matrix](https://oriongeneral.com/services.html): Detailed civil, industrial, OSHPD/ICRA, Procore superintendency, and RF deployment scope matrix.
+- [Free Superintendent Field Calculators](https://oriongeneral.com/tools.html): Zero-login Concrete Yardage & Tilt-Up Rigging Dead-Weight calculator, OSHPD/ICRA Negative-Air HEPA CFM Sizer, and Civil Trench Spoil & Pipe Bedding estimator.
 - [49Caliber Labs Sister Hub](https://49caliber.com/): Commercial mobile/desktop software, 915 MHz MeshMule-Core open-source LoRa telemetry, and RF hardware lab.
 
 ## Direct Contact

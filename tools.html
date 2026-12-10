@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W81F0VN40N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('set', 'linker', {
+      'domains': ['oriongeneral.com', 'www.oriongeneral.com', '49caliber.com', 'www.49caliber.com', 'caliber-labs.web.app'],
+      'accept_incoming': true
+    });
+    gtag('config', 'G-W81F0VN40N');
+  </script>
+  <title>Free Concrete Yardage, Tilt-Up Rigging Weight, OSHPD ICRA Negative Air &amp; Trench Calculators | OrionGC</title>
+  <meta name="description" content="Free superintendent field calculators by Orion General Contracting, Inc. (OrionGC • CSLB #1004573): Concrete Yardage &amp; Tilt-Up Panel Dead-Weight, OSHPD/ICRA Negative-Air HEPA CFM Sizer, and Civil Trench Spoil &amp; Pipe Bedding Estimator.">
+  <link rel="canonical" href="https://oriongeneral.com/tools.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oriongeneral.com/tools.html">
+  <meta property="og:title" content="Superintendent Field Calculators: Concrete, ICRA Negative Air &amp; Trench Spoil | OrionGC">
+  <meta property="og:description" content="Zero-login commercial &amp; heavy-civil field calculators: Concrete CY &amp; Tilt-Up Rigging Tonnage, OSHPD/ICRA HEPA Negative Air CFM, and Trench Spoil Swell.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://oriongeneral.com/tools.html#webapp",
+        "name": "OrionGC Superintendent Field Calculators",
+        "url": "https://oriongeneral.com/tools.html",
+        "applicationCategory": "EngineeringApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Concrete Slab & Tilt-Up Panel Cubic Yardage, Ready-Mix Truck Count, and Crane Rigging Dead-Weight Tonnage Calculator",
+          "OSHPD / ICRA Class III & IV Healthcare Negative-Air Containment CFM and HEPA Air Scrubber Sizer",
+          "Underground Civil Utility Trench Bank Cubic Yards (BCY), Loose Spoil Swell (LCY), Haul Truckload, and Pipe Bedding Tonnage Calculator"
+        ],
+        "publisher": {
+          "@type": "GeneralContractor",
+          "name": "Orion General Contracting, Inc.",
+          "url": "https://oriongeneral.com/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do you calculate OSHPD / ICRA negative-air CFM for healthcare containment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Multiply containment room volume in cubic feet (Length x Width x Height) by the required Air Changes Per Hour (6 ACH standard ICRA Class III/IV or 12 ACH high-hazard airborne isolation) and divide by 60 minutes, then apply a 1.25x leakage safety factor to maintain at least -0.01 inches water column pressure differential."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you estimate tilt-up concrete panel rigging weight and yardage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Divide Length (ft) x Width (ft) x (Thickness in inches / 12) by 27 to obtain net cubic yards. Multiply net cubic feet by 150 lb/ft3 for normal-weight reinforced concrete and divide by 2,000 for dead-weight crane rigging US tons before applying dynamic rigging factors."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="./49caliber_logo_vector.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      background-color: #0F172A;
+      background-image:
+        linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-display { font-family: 'Inter Tight', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .reticle-card {
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.96) 0%, rgba(2, 6, 23, 0.96) 100%);
+      border: 1px solid #1E293B;
+      border-radius: 1rem;
+    }
+    .calc-input {
+      width: 100%;
+      background: #020617;
+      border: 1px solid #334155;
+      border-radius: 0.6rem;
+      padding: 0.55rem 0.75rem;
+      color: #F8FAFC;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+    }
+    .calc-input:focus {
+      outline: none;
+      border-color: #00F0FF;
+      box-shadow: 0 0 0 2px rgba(0, 240, 255, 0.2);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#00F0FF] selection:text-[#020617] min-h-screen flex flex-col">
+  <div class="bg-[#020617] border-b border-[#1E293B] text-[11px] font-mono py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <span class="text-[#00F0FF] font-bold">OrionGC &bull; CA Corp #6187889 &bull; CSLB #1004573 &bull; Procore Certified Field Tools</span>
+      <a href="https://49caliber.com/tools/" class="text-[#38BDF8] hover:text-[#00F0FF] underline">Need 915 MHz LoRa RF &amp; Publishing Calculators? Open 49Caliber Bench Tools &rarr;</a>
+    </div>
+  </div>
+
+  <header class="border-b border-[#1E293B] bg-[#020617]/95 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="./index.html" class="flex items-center gap-3">
+        <img src="./49caliber_logo_vector.svg" alt="Orion General Contracting" class="w-10 h-10 rounded-xl border border-[#00F0FF]/50 object-cover" />
+        <span class="font-display font-black tracking-wide text-white text-sm sm:text-base">ORION <span class="text-[#00F0FF]">FIELD CALCULATORS</span> <span class="text-[#38BDF8] font-mono text-xs ml-1">// OrionGC</span></span>
+      </a>
+      <nav class="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-300">
+        <a href="./index.html" class="hover:text-[#00F0FF]">Overview</a>
+        <a href="./services.html" class="hover:text-[#00F0FF]">Scope Matrix</a>
+        <a href="./tools.html" class="text-[#00F0FF] font-bold">Field Calculators</a>
+        <a href="https://49caliber.com/" target="_blank" rel="noopener noreferrer" class="text-[#38BDF8] hover:text-[#00F0FF] font-mono font-bold">49Caliber Hub &rarr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 space-y-10">
+    <section class="space-y-3">
+      <div class="text-xs font-mono uppercase tracking-wider text-[#00F0FF] font-bold">Zero-Login Jobsite Trailer Utilities &bull; Instant Copyable Field Notes</div>
+      <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-white">Superintendent Concrete, OSHPD/ICRA &amp; Civil Trench Calculators</h1>
+      <p class="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
+        Fast, straightforward jobsite checks for concrete dispatch, tilt-up panel pick tonnage, healthcare negative-air containment, and underground utility trenching&mdash;built from thirty years in the field.
+      </p>
+    </section>
+
+    <!-- 1. CONCRETE & TILT-UP PANEL CALCULATOR -->
+    <section id="concrete-calc" class="reticle-card p-6 sm:p-8 space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#1E293B] pb-4">
+        <div>
+          <div class="text-xs font-mono uppercase tracking-wider text-[#00F0FF] font-bold">01 // Structural Concrete &amp; Tilt-Up Rigging</div>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Slab / Tilt-Up Panel Yardage, Ready-Mix Trucks &amp; Dead-Weight Tonnage</h2>
+        </div>
+        <button type="button" onclick="copyFieldSpec('conc-summary')" class="px-3 py-1.5 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold">Copy Concrete Spec</button>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="c-len" class="block text-xs font-mono text-slate-300 mb-1">Length / Panel Height (ft)</label>
+            <input id="c-len" type="number" step="0.5" value="38" oninput="calcConcrete()" class="calc-input">
+          </div>
+          <div>
+            <label for="c-wid" class="block text-xs font-mono text-slate-300 mb-1">Width (ft)</label>
+            <input id="c-wid" type="number" step="0.5" value="24" oninput="calcConcrete()" class="calc-input">
+          </div>
+          <div>
+            <label for="c-thk" class="block text-xs font-mono text-slate-300 mb-1">Slab / Panel Thickness (inches)</label>
+            <input id="c-thk" type="number" step="0.25" value="7.25" oninput="calcConcrete()" class="calc-input">
+          </div>
+          <div>
+            <label for="c-waste" class="block text-xs font-mono text-slate-300 mb-1">Pump &amp; Subgrade Waste (%)</label>
+            <input id="c-waste" type="number" step="1" value="8" oninput="calcConcrete()" class="calc-input">
+          </div>
+          <div>
+            <label for="c-pcf" class="block text-xs font-mono text-slate-300 mb-1">Reinforced Unit Weight (lb/ft&sup3;)</label>
+            <input id="c-pcf" type="number" step="1" value="150" oninput="calcConcrete()" class="calc-input">
+          </div>
+          <div>
+            <label for="c-truck" class="block text-xs font-mono text-slate-300 mb-1">Ready-Mix Truck Load (CY)</label>
+            <input id="c-truck" type="number" step="0.5" value="10" oninput="calcConcrete()" class="calc-input">
+          </div>
+        </div>
+        <div class="lg:col-span-5 bg-[#020617] border border-[#1E293B] rounded-xl p-5 space-y-3">
+          <div class="grid grid-cols-2 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Net Volume</div>
+              <div id="c-net" class="text-lg font-bold text-white mt-0.5">-- CY</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Order Volume</div>
+              <div id="c-order" class="text-lg font-bold text-[#00F0FF] mt-0.5">-- CY</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Ready-Mix Trucks</div>
+              <div id="c-trucks" class="text-lg font-bold text-[#38BDF8] mt-0.5">--</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Panel Dead Weight</div>
+              <div id="c-tons" class="text-lg font-bold text-amber-300 mt-0.5">-- tons</div>
+            </div>
+          </div>
+          <pre id="conc-summary" class="text-[11px] font-mono text-slate-300 bg-[#0F172A] p-3 rounded-lg border border-[#1E293B] whitespace-pre-wrap"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. OSHPD / ICRA NEGATIVE AIR CFM CALCULATOR -->
+    <section id="icra-calc" class="reticle-card p-6 sm:p-8 space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#1E293B] pb-4">
+        <div>
+          <div class="text-xs font-mono uppercase tracking-wider text-[#38BDF8] font-bold">02 // Healthcare &amp; Live-Occupancy Containment</div>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">OSHPD / ICRA Negative-Air CFM &amp; HEPA Scrubber Sizer</h2>
+        </div>
+        <button type="button" onclick="copyFieldSpec('icra-summary')" class="px-3 py-1.5 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold">Copy ICRA Spec</button>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="i-len" class="block text-xs font-mono text-slate-300 mb-1">Zone Length (ft)</label>
+            <input id="i-len" type="number" step="1" value="40" oninput="calcIcra()" class="calc-input">
+          </div>
+          <div>
+            <label for="i-wid" class="block text-xs font-mono text-slate-300 mb-1">Zone Width (ft)</label>
+            <input id="i-wid" type="number" step="1" value="28" oninput="calcIcra()" class="calc-input">
+          </div>
+          <div>
+            <label for="i-ht" class="block text-xs font-mono text-slate-300 mb-1">Deck / Ceiling Height (ft)</label>
+            <input id="i-ht" type="number" step="0.5" value="10" oninput="calcIcra()" class="calc-input">
+          </div>
+          <div>
+            <label for="i-ach" class="block text-xs font-mono text-slate-300 mb-1">Target Air Changes / Hr (ACH)</label>
+            <select id="i-ach" onchange="calcIcra()" class="calc-input">
+              <option value="6">6 ACH (Standard ICRA Class III / IV)</option>
+              <option value="12" selected>12 ACH (High-Risk OSHPD / Isolation)</option>
+            </select>
+          </div>
+          <div>
+            <label for="i-sf" class="block text-xs font-mono text-slate-300 mb-1">Envelope Leakage Safety Factor</label>
+            <input id="i-sf" type="number" step="0.05" value="1.25" oninput="calcIcra()" class="calc-input">
+          </div>
+          <div>
+            <label for="i-unit" class="block text-xs font-mono text-slate-300 mb-1">Loaded HEPA Machine Rating (CFM)</label>
+            <select id="i-unit" onchange="calcIcra()" class="calc-input">
+              <option value="500">500 CFM Portable Scrubber</option>
+              <option value="1000">1,000 CFM Standard Negative-Air</option>
+              <option value="1800" selected>1,800 CFM Heavy HEPA (2k Nominal)</option>
+            </select>
+          </div>
+        </div>
+        <div class="lg:col-span-5 bg-[#020617] border border-[#1E293B] rounded-xl p-5 space-y-3">
+          <div class="grid grid-cols-2 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Zone Volume</div>
+              <div id="i-vol" class="text-lg font-bold text-white mt-0.5">-- ft&sup3;</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Design Exhaust</div>
+              <div id="i-cfm" class="text-lg font-bold text-[#00F0FF] mt-0.5">-- CFM</div>
+            </div>
+            <div class="col-span-2 p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Minimum HEPA Machines Required (Hold &le; -0.01&quot; w.c.)</div>
+              <div id="i-units" class="text-lg font-bold text-emerald-400 mt-0.5">--</div>
+            </div>
+          </div>
+          <pre id="icra-summary" class="text-[11px] font-mono text-slate-300 bg-[#0F172A] p-3 rounded-lg border border-[#1E293B] whitespace-pre-wrap"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TRENCH EXCAVATION, BEDDING & SPOIL SWELL -->
+    <section id="trench-calc" class="reticle-card p-6 sm:p-8 space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#1E293B] pb-4">
+        <div>
+          <div class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold">03 // Underground Civil Utilities &amp; Earthwork</div>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Trench Excavation, Loose Spoil Swell &amp; Pipe Bedding Estimator</h2>
+        </div>
+        <button type="button" onclick="copyFieldSpec('tr-summary')" class="px-3 py-1.5 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold">Copy Trench Spec</button>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="t-len" class="block text-xs font-mono text-slate-300 mb-1">Trench Run Length (LF)</label>
+            <input id="t-len" type="number" step="5" value="250" oninput="calcTrench()" class="calc-input">
+          </div>
+          <div>
+            <label for="t-wid" class="block text-xs font-mono text-slate-300 mb-1">Trench Cut Width (ft)</label>
+            <input id="t-wid" type="number" step="0.25" value="3.0" oninput="calcTrench()" class="calc-input">
+          </div>
+          <div>
+            <label for="t-dep" class="block text-xs font-mono text-slate-300 mb-1">Average Cut Depth (ft, &ge;5 ft check shoring)</label>
+            <input id="t-dep" type="number" step="0.5" value="6.0" oninput="calcTrench()" class="calc-input">
+          </div>
+          <div>
+            <label for="t-bed" class="block text-xs font-mono text-slate-300 mb-1">Crushed Rock Bedding Zone (in)</label>
+            <input id="t-bed" type="number" step="1" value="12" oninput="calcTrench()" class="calc-input">
+          </div>
+          <div>
+            <label for="t-swell" class="block text-xs font-mono text-slate-300 mb-1">Soil Swell Factor</label>
+            <select id="t-swell" onchange="calcTrench()" class="calc-input">
+              <option value="1.15">Sand / Gravel (+15% Swell)</option>
+              <option value="1.25">Common Earth / Loam (+25% Swell)</option>
+              <option value="1.35" selected>Bay Mud / Dense Clay (+35% Swell)</option>
+              <option value="1.45">Fractured Rock / Caliche (+45% Swell)</option>
+            </select>
+          </div>
+          <div>
+            <label for="t-truck" class="block text-xs font-mono text-slate-300 mb-1">Haul Truck Capacity (Loose CY)</label>
+            <select id="t-truck" onchange="calcTrench()" class="calc-input">
+              <option value="10">10 CY Ten-Wheeler</option>
+              <option value="14" selected>14 CY Super-Dump</option>
+              <option value="18">18 CY End-Dump / Transfer</option>
+            </select>
+          </div>
+        </div>
+        <div class="lg:col-span-5 bg-[#020617] border border-[#1E293B] rounded-xl p-5 space-y-3">
+          <div class="grid grid-cols-2 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Bank Cut (BCY)</div>
+              <div id="t-bcy" class="text-lg font-bold text-white mt-0.5">-- BCY</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Loose Spoil (LCY)</div>
+              <div id="t-lcy" class="text-lg font-bold text-[#00F0FF] mt-0.5">-- LCY</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Spoil Haul Loads</div>
+              <div id="t-loads" class="text-lg font-bold text-[#38BDF8] mt-0.5">--</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Bedding Rock</div>
+              <div id="t-rock" class="text-lg font-bold text-amber-300 mt-0.5">-- tons</div>
+            </div>
+          </div>
+          <pre id="tr-summary" class="text-[11px] font-mono text-slate-300 bg-[#0F172A] p-3 rounded-lg border border-[#1E293B] whitespace-pre-wrap"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#1E293B] bg-[#020617] py-8 text-center text-xs font-mono text-slate-400 space-y-1">
+    <div>Orion General Contracting, Inc. &mdash; OrionGC (CA Corp #6187889 &bull; CSLB #1004573) &bull; PO Box 44, Vallejo, CA 94590</div>
+    <div>Phone: (541) 848-7050 &bull; jthreet@49caliber.com &bull; Sister Firm: <a href="https://49caliber.com/tools/" class="text-[#00F0FF] underline">49Caliber Labs Engineering Tools</a></div>
+  </footer>
+
+  <script>
+    function copyFieldSpec(id) {
+      var el = document.getElementById(id);
+      if (!el || !navigator.clipboard) return;
+      navigator.clipboard.writeText(el.textContent || '');
+    }
+
+    function calcConcrete() {
+      var len = Math.max(0.1, parseFloat(document.getElementById('c-len').value) || 0);
+      var wid = Math.max(0.1, parseFloat(document.getElementById('c-wid').value) || 0);
+      var thkIn = Math.max(0.5, parseFloat(document.getElementById('c-thk').value) || 0);
+      var wastePct = Math.max(0, parseFloat(document.getElementById('c-waste').value) || 0);
+      var pcf = Math.max(90, parseFloat(document.getElementById('c-pcf').value) || 150);
+      var truckCy = Math.max(1, parseFloat(document.getElementById('c-truck').value) || 10);
+
+      var areaSf = len * wid;
+      var netCf = areaSf * (thkIn / 12);
+      var netCy = netCf / 27;
+      var orderCy = netCy * (1 + wastePct / 100);
+      var trucks = Math.ceil(orderCy / truckCy);
+      var deadLbs = netCf * pcf;
+      var deadTons = deadLbs / 2000;
+
+      document.getElementById('c-net').textContent = netCy.toFixed(2) + ' CY';
+      document.getElementById('c-order').textContent = orderCy.toFixed(2) + ' CY';
+      document.getElementById('c-trucks').textContent = trucks + ' trucks';
+      document.getElementById('c-tons').textContent = deadTons.toFixed(1) + ' tons';
+      document.getElementById('conc-summary').textContent =
+        'Footprint: ' + areaSf.toFixed(1) + ' SF @ ' + thkIn + '" thick | Net: ' + netCy.toFixed(2) + ' CY\n' +
+        'Dispatch Order (+' + wastePct + '%): ' + orderCy.toFixed(2) + ' CY (' + trucks + ' loads @ ' + truckCy + ' CY)\n' +
+        'Static Panel Weight: ' + Math.round(deadLbs).toLocaleString() + ' lbs (' + deadTons.toFixed(2) + ' US tons — verify crane chart + suction/insert factor)';
+    }
+
+    function calcIcra() {
+      var len = Math.max(1, parseFloat(document.getElementById('i-len').value) || 1);
+      var wid = Math.max(1, parseFloat(document.getElementById('i-wid').value) || 1);
+      var ht = Math.max(1, parseFloat(document.getElementById('i-ht').value) || 1);
+      var ach = parseFloat(document.getElementById('i-ach').value) || 12;
+      var sf = Math.max(1, parseFloat(document.getElementById('i-sf').value) || 1.25);
+      var unitCfm = Math.max(100, parseFloat(document.getElementById('i-unit').value) || 1800);
+
+      var vol = len * wid * ht;
+      var baseCfm = (vol * ach) / 60;
+      var designCfm = baseCfm * sf;
+      var units = Math.ceil(designCfm / unitCfm);
+
+      document.getElementById('i-vol').textContent = Math.round(vol).toLocaleString() + ' ft³';
+      document.getElementById('i-cfm').textContent = Math.ceil(designCfm).toLocaleString() + ' CFM';
+      document.getElementById('i-units').textContent = units + ' unit(s) (+1 standby rec.)';
+      document.getElementById('icra-summary').textContent =
+        'Zone: ' + len + '\' × ' + wid + '\' × ' + ht + '\' (' + Math.round(vol).toLocaleString() + ' ft³) @ ' + ach + ' ACH\n' +
+        'Base Exhaust: ' + Math.ceil(baseCfm) + ' CFM | w/ ' + sf.toFixed(2) + 'x Margin: ' + Math.ceil(designCfm) + ' CFM\n' +
+        'Deploy ' + units + ' × ' + unitCfm + ' CFM HEPA Negative-Air machine(s) w/ digital manometer logging <= -0.01" w.c.';
+    }
+
+    function calcTrench() {
+      var len = Math.max(1, parseFloat(document.getElementById('t-len').value) || 1);
+      var wid = Math.max(0.5, parseFloat(document.getElementById('t-wid').value) || 1);
+      var dep = Math.max(0.5, parseFloat(document.getElementById('t-dep').value) || 1);
+      var bedIn = Math.max(0, parseFloat(document.getElementById('t-bed').value) || 0);
+      var swell = parseFloat(document.getElementById('t-swell').value) || 1.35;
+      var truckCy = parseFloat(document.getElementById('t-truck').value) || 14;
+
+      var bcy = (len * wid * dep) / 27;
+      var lcy = bcy * swell;
+      var loads = Math.ceil(lcy / truckCy);
+      var bedCy = (len * wid * (bedIn / 12)) / 27;
+      var rockTons = bedCy * 1.45;
+      var shoringNote = dep >= 5 ? 'Cal/OSHA PERMIT & SHORING/TRENCH BOX REQUIRED (>= 5.0 ft depth)' : 'Depth < 5.0 ft (Competent Person soil inspection still required)';
+
+      document.getElementById('t-bcy').textContent = bcy.toFixed(1) + ' BCY';
+      document.getElementById('t-lcy').textContent = lcy.toFixed(1) + ' LCY';
+      document.getElementById('t-loads').textContent = loads + ' loads';
+      document.getElementById('t-rock').textContent = rockTons.toFixed(1) + ' tons';
+      document.getElementById('tr-summary').textContent =
+        'Run: ' + len + ' LF × ' + wid + '\' W × ' + dep + '\' D | Bank: ' + bcy.toFixed(1) + ' BCY -> Loose: ' + lcy.toFixed(1) + ' LCY\n' +
+        'Spoil Haul: ' + loads + ' truckloads @ ' + truckCy + ' LCY | Bedding (' + bedIn + '"): ' + bedCy.toFixed(1) + ' CY (~' + rockTons.toFixed(1) + ' tons)\n' +
+        'Safety: ' + shoringNote;
+    }
+
+    calcConcrete();
+    calcIcra();
+    calcTrench();
+  </script>
+</body>
+</html>

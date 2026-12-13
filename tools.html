@@ -3,25 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Google tag (gtag.js) -->
+  <!-- Google tag (gtag.js) — Dual-Property & Cross-Domain Linker -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W81F0VN40N"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('set', 'linker', {
-      'domains': ['oriongeneral.com', 'www.oriongeneral.com', '49caliber.com', 'www.49caliber.com', 'caliber-labs.web.app'],
+      'domains': ['oriongeneral.com', 'www.oriongeneral.com', '49caliber.com', 'www.49caliber.com', 'caliber-labs.web.app', 'caliber-labs.firebaseapp.com', '49caliber-labs.github.io'],
       'accept_incoming': true
     });
     gtag('config', 'G-W81F0VN40N');
+    gtag('config', 'G-6S9T9EQYT6');
   </script>
   <title>Free Concrete Yardage, Tilt-Up Rigging Weight, OSHPD ICRA Negative Air &amp; Trench Calculators | OrionGC</title>
-  <meta name="description" content="Free superintendent field calculators by Orion General Contracting, Inc. (OrionGC • CSLB #1004573): Concrete Yardage &amp; Tilt-Up Panel Dead-Weight, OSHPD/ICRA Negative-Air HEPA CFM Sizer, and Civil Trench Spoil &amp; Pipe Bedding Estimator.">
+  <meta name="description" content="Free zero-login superintendent &amp; remote deployment field calculators by Orion General Contracting, Inc. (OrionGC • CSLB #1004573): Concrete Yardage &amp; Tilt-Up Panel Dead-Weight, OSHPD/ICRA Negative-Air HEPA CFM Sizer, and Civil Trench Spoil &amp; Pipe Bedding Estimator.">
   <link rel="canonical" href="https://oriongeneral.com/tools.html">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oriongeneral.com/tools.html">
-  <meta property="og:title" content="Superintendent Field Calculators: Concrete, ICRA Negative Air &amp; Trench Spoil | OrionGC">
-  <meta property="og:description" content="Zero-login commercial &amp; heavy-civil field calculators: Concrete CY &amp; Tilt-Up Rigging Tonnage, OSHPD/ICRA HEPA Negative Air CFM, and Trench Spoil Swell.">
+  <meta property="og:title" content="Superintendent &amp; Field Deployment Calculators: Concrete, ICRA &amp; Trench | OrionGC">
+  <meta property="og:description" content="Zero-login heavy-civil &amp; remote installation calculators: Concrete CY &amp; Rigging Tonnage, OSHPD/ICRA HEPA Negative Air CFM, and Trench Spoil Swell.">
+  <meta property="og:image" content="https://oriongeneral.com/assets/img/orion-field-rigging.png">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
   {
@@ -30,7 +32,7 @@
       {
         "@type": "WebApplication",
         "@id": "https://oriongeneral.com/tools.html#webapp",
-        "name": "OrionGC Superintendent Field Calculators",
+        "name": "OrionGC Superintendent & Field Deployment Calculators",
         "url": "https://oriongeneral.com/tools.html",
         "applicationCategory": "EngineeringApplication",
         "operatingSystem": "Any (Web Browser)",
@@ -41,17 +43,17 @@
           "priceCurrency": "USD"
         },
         "featureList": [
-          "Concrete Slab & Tilt-Up Panel Cubic Yardage, Ready-Mix Truck Count, and Crane Rigging Dead-Weight Tonnage Calculator",
+          "Concrete Slab, Pier Footing & Tilt-Up Panel Cubic Yardage, Ready-Mix Truck Count, and Crane Rigging Dead-Weight Tonnage Calculator",
           "OSHPD / ICRA Class III & IV Healthcare Negative-Air Containment CFM and HEPA Air Scrubber Sizer",
-          "Underground Civil Utility Trench Bank Cubic Yards (BCY), Loose Spoil Swell (LCY), Haul Truckload, and Pipe Bedding Tonnage Calculator"
+          "Underground Civil Utility & Conduit Trench Bank Cubic Yards (BCY), Loose Spoil Swell (LCY), Haul Truckload, and Pipe Bedding Tonnage Calculator"
         ],
         "publisher": {
           "@type": "GeneralContractor",
           "name": "Orion General Contracting, Inc.",
           "url": "https://oriongeneral.com/",
           "sameAs": [
-            "https://49caliber.com/",
             "https://oriongeneral.com/",
+            "https://49caliber.com/",
             "https://www.instagram.com/joelthreetjr/",
             "https://www.facebook.com/joel.threet",
             "https://www.linkedin.com/in/joel-threet/",
@@ -86,26 +88,60 @@
   <link rel="icon" type="image/svg+xml" href="./49caliber_logo_vector.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
   <style>
     :root { color-scheme: dark; }
-    body {
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: #0F172A;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-display { font-family: 'Inter Tight', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .rf-grid-bg {
       background-color: #0F172A;
       background-image:
         linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
       background-size: 40px 40px;
-      color: #F8FAFC;
-      font-family: 'Inter', sans-serif;
     }
-    .font-display { font-family: 'Inter Tight', sans-serif; }
-    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .rf-void-band {
+      background-color: #020617;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(0, 240, 255, 0.07) 0%, transparent 60%),
+        linear-gradient(to right, rgba(30, 41, 59, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.35) 1px, transparent 1px);
+      background-size: 100% 100%, 40px 40px, 40px 40px;
+    }
+    @keyframes reticleGlow {
+      0%, 100% { border-color: rgba(0, 240, 255, 0.65); box-shadow: 0 0 10px rgba(0, 240, 255, 0.18); }
+      50% { border-color: #00F0FF; box-shadow: 0 0 18px rgba(0, 240, 255, 0.42); }
+    }
     .reticle-card {
+      position: relative;
       background: linear-gradient(180deg, rgba(15, 23, 42, 0.96) 0%, rgba(2, 6, 23, 0.96) 100%);
       border: 1px solid #1E293B;
       border-radius: 1rem;
     }
+    .reticle-brackets::before, .reticle-brackets::after {
+      content: '';
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      pointer-events: none;
+      z-index: 10;
+      animation: reticleGlow 4s ease-in-out infinite;
+    }
+    .reticle-brackets::before { top: -1px; right: -1px; border-top: 2px solid #00F0FF; border-right: 2px solid #00F0FF; border-top-right-radius: 0.35rem; }
+    .reticle-brackets::after { bottom: -1px; left: -1px; border-bottom: 2px solid #00F0FF; border-left: 2px solid #00F0FF; border-bottom-left-radius: 0.35rem; }
     .calc-input {
       width: 100%;
       background: #020617;
@@ -115,54 +151,130 @@
       color: #F8FAFC;
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.85rem;
+      transition: border-color 180ms ease, box-shadow 180ms ease;
     }
     .calc-input:focus {
       outline: none;
       border-color: #00F0FF;
       box-shadow: 0 0 0 2px rgba(0, 240, 255, 0.2);
     }
+    .btn-cyan-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: #00F0FF;
+      color: #020617;
+      font-weight: 800;
+      font-size: 0.875rem;
+      padding: 0.75rem 1.4rem;
+      border-radius: 0.75rem;
+      border: 1px solid #00F0FF;
+      box-shadow: 0 0 22px rgba(0, 240, 255, 0.25);
+      transition: all 180ms ease;
+      text-decoration: none;
+    }
+    .btn-cyan-primary:hover { background: #38BDF8; border-color: #38BDF8; transform: translateY(-1px); }
   </style>
 </head>
-<body class="antialiased selection:bg-[#00F0FF] selection:text-[#020617] min-h-screen flex flex-col">
+<body class="rf-grid-bg antialiased selection:bg-[#00F0FF] selection:text-[#020617] min-h-screen flex flex-col">
+
+  <!-- TOP TELEMETRY & VERIFIED CREDENTIAL RIBBON -->
   <div class="bg-[#020617] border-b border-[#1E293B] text-[11px] font-mono py-2 px-4">
-    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
-      <span class="text-[#00F0FF] font-bold">OrionGC &bull; CA Corp #6187889 &bull; CSLB #1004573 &bull; Procore Certified Field Tools</span>
-      <a href="https://49caliber.com/tools/" class="text-[#38BDF8] hover:text-[#00F0FF] underline">Need 915 MHz LoRa RF &amp; Publishing Calculators? Open 49Caliber Bench Tools &rarr;</a>
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-slate-300">
+        <span class="inline-flex items-center gap-1.5 text-[#00F0FF] font-bold">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#00F0FF]"></span>
+          OrionGC &bull; CA Corp #6187889 &bull; CSLB #1004573 &bull; Procore Field Utilities
+        </span>
+      </div>
+      <a href="https://49caliber.com/tools/" target="_blank" rel="noopener noreferrer" class="text-[#38BDF8] hover:text-[#00F0FF] underline">
+        Need 915 MHz LoRa Link Budget, Fresnel &amp; VSWR Calculators? Open 49Caliber Bench Tools &rarr;
+      </a>
     </div>
   </div>
 
-  <header class="border-b border-[#1E293B] bg-[#020617]/95 backdrop-blur sticky top-0 z-40">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
-      <a href="./index.html" class="flex items-center gap-3">
-        <img src="./49caliber_logo_vector.svg" alt="Orion General Contracting" class="w-10 h-10 rounded-xl border border-[#00F0FF]/50 object-cover" />
-        <span class="font-display font-black tracking-wide text-white text-sm sm:text-base">ORION <span class="text-[#00F0FF]">FIELD CALCULATORS</span> <span class="text-[#38BDF8] font-mono text-xs ml-1">// OrionGC</span></span>
+  <!-- STICKY HEADER -->
+  <header class="bg-[#020617]/95 backdrop-blur-md border-b border-[#1E293B] sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="./index.html" class="flex items-center gap-3.5 shrink-0 group">
+        <div class="relative w-12 h-12 rounded-xl overflow-hidden border border-[#00F0FF]/50 bg-[#020617] shadow-[0_0_15px_rgba(0,240,255,0.2)]">
+          <img src="./49caliber_logo_vector.svg" alt="Orion General Contracting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-1.5 leading-none">
+            <span class="font-display font-black text-base sm:text-xl tracking-wider text-white">ORION</span>
+            <span class="font-display font-bold text-base sm:text-xl tracking-[0.12em] text-[#00F0FF]">GENERAL</span>
+            <span class="hidden sm:inline font-mono text-xs text-[#38BDF8] ml-1">// OrionGC</span>
+          </div>
+          <span class="text-[10px] font-mono uppercase tracking-widest text-[#64748B] mt-1">
+            Superintendent &amp; Field Deployment Calculators
+          </span>
+        </div>
       </a>
-      <nav class="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-300">
-        <a href="./index.html" class="hover:text-[#00F0FF]">Overview</a>
-        <a href="./services.html" class="hover:text-[#00F0FF]">Scope Matrix</a>
-        <a href="./tools.html" class="text-[#00F0FF] font-bold">Field Calculators</a>
-        <a href="https://49caliber.com/" target="_blank" rel="noopener noreferrer" class="text-[#38BDF8] hover:text-[#00F0FF] font-mono font-bold">49Caliber Hub &rarr;</a>
+
+      <nav class="hidden lg:flex items-center gap-2 text-xs font-semibold text-slate-300">
+        <a href="./index.html" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-[#00F0FF] transition">Overview</a>
+        <a href="./services.html" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-white transition">Scope Matrix</a>
+        <a href="./tools.html" class="px-3 py-2 rounded-lg bg-[#0F172A] text-[#00F0FF] font-bold">Field Calculators</a>
+        <a href="https://49caliber.com/tools/" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-[#38BDF8] transition">915 MHz RF Tools &rarr;</a>
       </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://49caliber.com/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-[#38BDF8]/50 bg-[#0F172A] text-[#38BDF8] hover:border-[#00F0FF] hover:text-[#00F0FF] text-xs font-mono font-bold transition">
+          <i data-lucide="radio" class="w-3.5 h-3.5"></i>
+          <span>49Caliber Hub</span>
+        </a>
+        <a href="./index.html#dispatch" class="btn-cyan-primary text-xs py-2 px-4">
+          <i data-lucide="send" class="w-3.5 h-3.5"></i>
+          <span>Dispatch</span>
+        </a>
+        <button type="button" id="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Toggle Navigation Menu" aria-expanded="false" class="lg:hidden p-2 rounded-lg border border-[#1E293B] bg-[#0F172A] text-slate-200 hover:border-[#00F0FF] transition">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-[#1E293B] bg-[#020617] px-4 py-4 space-y-2 text-xs font-semibold">
+      <a href="./index.html" class="block px-3 py-2 rounded-lg hover:bg-[#0F172A] text-slate-200">Overview &amp; Field Ops</a>
+      <a href="./services.html" class="block px-3 py-2 rounded-lg hover:bg-[#0F172A] text-slate-200">Technical Scope Matrix</a>
+      <a href="./tools.html" class="block px-3 py-2 rounded-lg bg-[#0F172A] text-[#00F0FF] font-bold">Field Calculators (Concrete / ICRA / Trench)</a>
+      <a href="https://49caliber.com/tools/" target="_blank" rel="noopener noreferrer" class="block px-3 py-2 rounded-lg hover:bg-[#0F172A] text-[#38BDF8]">49Caliber 915 MHz RF &amp; Bench Tools &rarr;</a>
+      <a href="./index.html#dispatch" class="block px-3 py-2 rounded-lg bg-[#00F0FF] text-[#020617] font-extrabold text-center">Mobilize OrionGC &rarr;</a>
     </div>
   </header>
 
-  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 space-y-10">
-    <section class="space-y-3">
-      <div class="text-xs font-mono uppercase tracking-wider text-[#00F0FF] font-bold">Zero-Login Jobsite Trailer Utilities &bull; Instant Copyable Field Notes</div>
-      <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-white">Superintendent Concrete, OSHPD/ICRA &amp; Civil Trench Calculators</h1>
-      <p class="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
-        Fast, straightforward jobsite checks for concrete dispatch, tilt-up panel pick tonnage, healthcare negative-air containment, and underground utility trenching&mdash;built from thirty years in the field.
-      </p>
-    </section>
+  <!-- PAGE HERO BAND -->
+  <section class="rf-void-band border-b border-[#1E293B] py-12 sm:py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reticle-card reticle-brackets p-7 sm:p-10 space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#020617] border border-[#00F0FF]/40 text-[#00F0FF] text-xs font-mono font-bold uppercase tracking-wider">
+          <i data-lucide="calculator" class="w-3.5 h-3.5"></i>
+          <span>Zero-Login Jobsite Trailer &amp; Remote Site Utilities</span>
+        </div>
+        <h1 class="font-display text-3xl sm:text-5xl font-black text-white tracking-tight">
+          Concrete, OSHPD/ICRA &amp; <span class="text-[#00F0FF]">Civil Trench Calculators</span>
+        </h1>
+        <p class="text-sm sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
+          Fast, client-side field checks for concrete pad &amp; tilt-up panel dispatch, crane pick dead-weight tonnage, healthcare negative-air HEPA containment, and underground utility or conduit trenching&mdash;built from thirty years in the field.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
 
     <!-- 1. CONCRETE & TILT-UP PANEL CALCULATOR -->
-    <section id="concrete-calc" class="reticle-card p-6 sm:p-8 space-y-5">
+    <section id="concrete-calc" class="reticle-card reticle-brackets p-6 sm:p-8 space-y-5">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#1E293B] pb-4">
         <div>
-          <div class="text-xs font-mono uppercase tracking-wider text-[#00F0FF] font-bold">01 // Structural Concrete &amp; Tilt-Up Rigging</div>
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Slab / Tilt-Up Panel Yardage, Ready-Mix Trucks &amp; Dead-Weight Tonnage</h2>
+          <div class="text-xs font-mono uppercase tracking-wider text-[#00F0FF] font-bold">01 // Structural Concrete, Pads &amp; Tilt-Up Rigging</div>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Slab / Panel Yardage, Ready-Mix Trucks &amp; Dead-Weight Tonnage</h2>
         </div>
-        <button type="button" onclick="copyFieldSpec('conc-summary')" class="px-3 py-1.5 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold">Copy Concrete Spec</button>
+        <button type="button" id="btn-copy-conc" onclick="copyFieldSpec('conc-summary', 'btn-copy-conc')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#00F0FF]/15 hover:bg-[#00F0FF]/25 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold transition shrink-0">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span>Copy Concrete Spec</span>
+        </button>
       </div>
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -216,13 +328,16 @@
     </section>
 
     <!-- 2. OSHPD / ICRA NEGATIVE AIR CFM CALCULATOR -->
-    <section id="icra-calc" class="reticle-card p-6 sm:p-8 space-y-5">
+    <section id="icra-calc" class="reticle-card reticle-brackets p-6 sm:p-8 space-y-5">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#1E293B] pb-4">
         <div>
           <div class="text-xs font-mono uppercase tracking-wider text-[#38BDF8] font-bold">02 // Healthcare &amp; Live-Occupancy Containment</div>
           <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">OSHPD / ICRA Negative-Air CFM &amp; HEPA Scrubber Sizer</h2>
         </div>
-        <button type="button" onclick="copyFieldSpec('icra-summary')" class="px-3 py-1.5 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold">Copy ICRA Spec</button>
+        <button type="button" id="btn-copy-icra" onclick="copyFieldSpec('icra-summary', 'btn-copy-icra')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#00F0FF]/15 hover:bg-[#00F0FF]/25 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold transition shrink-0">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span>Copy ICRA Spec</span>
+        </button>
       </div>
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -279,13 +394,16 @@
     </section>
 
     <!-- 3. TRENCH EXCAVATION, BEDDING & SPOIL SWELL -->
-    <section id="trench-calc" class="reticle-card p-6 sm:p-8 space-y-5">
+    <section id="trench-calc" class="reticle-card reticle-brackets p-6 sm:p-8 space-y-5">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#1E293B] pb-4">
         <div>
-          <div class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold">03 // Underground Civil Utilities &amp; Earthwork</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold">03 // Underground Civil Utilities, Conduit &amp; Earthwork</div>
           <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Trench Excavation, Loose Spoil Swell &amp; Pipe Bedding Estimator</h2>
         </div>
-        <button type="button" onclick="copyFieldSpec('tr-summary')" class="px-3 py-1.5 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold">Copy Trench Spec</button>
+        <button type="button" id="btn-copy-tr" onclick="copyFieldSpec('tr-summary', 'btn-copy-tr')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#00F0FF]/15 hover:bg-[#00F0FF]/25 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold transition shrink-0">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span>Copy Trench Spec</span>
+        </button>
       </div>
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -346,25 +464,86 @@
         </div>
       </div>
     </section>
+
+    <!-- Cross-Link to 49Caliber RF Link Budget Calculators -->
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-[#38BDF8]/40 bg-[#020617] p-6 text-sm">
+      <div class="space-y-1">
+        <div class="font-mono text-xs uppercase text-[#38BDF8] font-bold">Planning a Remote 915 MHz Relay or Antenna Mast?</div>
+        <p class="text-slate-300 text-xs sm:text-sm">
+          Pair civil footing and trenching numbers with 49Caliber Labs&rsquo; free <strong>915 MHz LoRa Free-Space Path Loss, 1st Fresnel Zone &amp; VSWR Return Loss</strong> calculators.
+        </p>
+      </div>
+      <a href="https://49caliber.com/tools/" target="_blank" rel="noopener noreferrer" class="btn-cyan-primary text-xs py-2.5 px-4 shrink-0">
+        <span>Open 49Caliber RF Calculators &rarr;</span>
+      </a>
+    </div>
   </main>
 
-  <footer class="border-t border-[#1E293B] bg-[#020617] py-8 text-center text-xs font-mono text-slate-400 space-y-2">
-    <div>Orion General Contracting, Inc. &mdash; OrionGC (CA Corp #6187889 &bull; CSLB #1004573) &bull; PO Box 44, Vallejo, CA 94590</div>
-    <div>Phone: (541) 848-7050 &bull; jthreet@49caliber.com &bull; Sister Firm: <a href="https://49caliber.com/tools/" class="text-[#00F0FF] underline">49Caliber Labs Engineering Tools</a></div>
-    <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-slate-300">
-      <a href="https://49caliber.com/links/" target="_blank" rel="noopener noreferrer" class="text-[#00F0FF] hover:underline">Bio Links</a>
-      <a href="https://www.instagram.com/joelthreetjr/" target="_blank" rel="noopener noreferrer" class="hover:text-[#00F0FF]">Instagram</a>
-      <a href="https://www.facebook.com/joel.threet" target="_blank" rel="noopener noreferrer" class="hover:text-[#38BDF8]">Facebook</a>
-      <a href="https://www.linkedin.com/in/joel-threet/" target="_blank" rel="noopener noreferrer" class="hover:text-[#38BDF8]">LinkedIn</a>
-      <a href="https://github.com/49Caliber-Labs" target="_blank" rel="noopener noreferrer" class="hover:text-white">GitHub</a>
+  <!-- MIDNIGHT SLATE FOOTER -->
+  <footer class="bg-[#020617] text-[#64748B] py-12 border-t border-[#1E293B]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-[#1E293B]">
+        <div class="flex items-center gap-3.5">
+          <img src="./49caliber_logo_vector.svg" alt="Orion General Contracting, Inc." class="w-11 h-11 rounded-xl border border-[#00F0FF]/40 object-cover" />
+          <div>
+            <div class="font-display font-black text-white text-base tracking-wider">
+              ORION <span class="text-[#00F0FF]">GENERAL CONTRACTING, INC.</span>
+            </div>
+            <div class="text-[11px] font-mono text-[#64748B]">
+              OrionGC &bull; CA Corp #6187889 &bull; CSLB #1004573 &bull; Technical Field Partner to 49Caliber Labs, Inc. (#B20260491034)
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono text-slate-300">
+          <a href="./index.html" class="hover:text-[#00F0FF]">Overview</a>
+          <a href="./services.html" class="hover:text-[#00F0FF]">Scope Matrix</a>
+          <a href="./tools.html" class="text-[#00F0FF] font-semibold">Field Calculators</a>
+          <a href="./index.html#dispatch" class="hover:text-[#00F0FF]">Dispatch</a>
+          <a href="https://49caliber.com/tools/" target="_blank" rel="noopener noreferrer" class="text-[#38BDF8] hover:text-[#00F0FF]">49Caliber RF Tools &rarr;</a>
+          <a href="https://49caliber.com/links/" target="_blank" rel="noopener noreferrer" class="text-[#00F0FF] hover:underline">Bio Links</a>
+          <a href="https://www.instagram.com/joelthreetjr/" target="_blank" rel="noopener noreferrer" class="hover:text-[#00F0FF]">Instagram</a>
+          <a href="https://www.facebook.com/joel.threet" target="_blank" rel="noopener noreferrer" class="hover:text-[#38BDF8]">Facebook</a>
+          <a href="https://www.linkedin.com/in/joel-threet/" target="_blank" rel="noopener noreferrer" class="hover:text-[#38BDF8]">LinkedIn</a>
+          <a href="https://github.com/49Caliber-Labs" target="_blank" rel="noopener noreferrer" class="hover:text-white">GitHub</a>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#64748B]">
+        <div>
+          &copy; 2026 Orion General Contracting, Inc. (OrionGC) &bull; PO Box 44, Vallejo, CA 94590 &bull; (541) 848-7050
+        </div>
+        <div>
+          Field Deployments &bull; Remote Installations &bull; Heavy Civil &amp; 49Caliber Labs Technical Support
+        </div>
+      </div>
     </div>
   </footer>
 
   <script>
-    function copyFieldSpec(id) {
+    function toggleMobileNav() {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var btn = document.getElementById('mobile-menu-btn');
+      if (!drawer) return;
+      var isHidden = drawer.classList.toggle('hidden');
+      if (btn) btn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+    }
+
+    function copyFieldSpec(id, btnId) {
       var el = document.getElementById(id);
       if (!el || !navigator.clipboard) return;
-      navigator.clipboard.writeText(el.textContent || '');
+      navigator.clipboard.writeText(el.textContent || '').then(function () {
+        var btn = btnId ? document.getElementById(btnId) : null;
+        if (btn) {
+          var orig = btn.innerHTML;
+          btn.innerHTML = '<i data-lucide="check" class="w-3.5 h-3.5 text-[#00F0FF]"></i><span>Copied!</span>';
+          if (window.lucide) window.lucide.createIcons();
+          setTimeout(function () {
+            btn.innerHTML = orig;
+            if (window.lucide) window.lucide.createIcons();
+          }, 2000);
+        }
+      });
     }
 
     function calcConcrete() {
@@ -443,6 +622,9 @@
     calcConcrete();
     calcIcra();
     calcTrench();
+    if (window.lucide) {
+      window.lucide.createIcons();
+    }
   </script>
 </body>
 </html>

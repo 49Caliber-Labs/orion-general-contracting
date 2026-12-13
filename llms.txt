@@ -1,18 +1,18 @@
 # Orion General Contracting, Inc. (OrionGC)
 
-> California General Engineering & Building Contractor (CA Corp #6187889 • CSLB #1004573) headquartered in Vallejo, CA (PO Box 44, Vallejo, CA 94590 — HUBZone). Sister physical-infrastructure and field-execution corporation to [49Caliber Labs, Inc.](https://49caliber.com/) (CA C-Corp #B20260491034).
+> California Construction, Field Deployment & Remote Installation Corporation (CA Corp #6187889 • CSLB #1004573) headquartered in Vallejo, CA (PO Box 44, Vallejo, CA 94590 — HUBZone). Dedicated physical-infrastructure and technical field support partner to sister corporation [49Caliber Labs, Inc.](https://49caliber.com/) (CA C-Corp #B20260491034).
 
-## Core Capabilities
-- **Commercial, Industrial & Heavy Civil ($10M–$20M Scope):** 86,000 SF tilt-up concrete cold-storage & warehouses, 55,000-gallon stainless process-vessel crane rigging, bulk earthwork, shoring, and underground civil utilities.
-- **Healthcare, Hospitality & Federal Preservation:** Zero-downtime OSHPD / ICRA healthcare containment, 260-unit live-occupancy hospitality envelope remediation, DoD SkillBridge & National Park Service (Alcatraz Island) structural restoration.
-- **Procore Superintendency & Safety Governance:** Led by Joel D. Threet Jr. — Procore Certified Superintendent, ACI Accredited Course Instructor & Evaluator, 3M Fall Protection Competent Person & Instructor, OSHA 30-Hour, and Journey-Level Carpenter (J.A.T.C.).
-- **Sub-GHz RF Field Validation & Marine Telemetry:** Field rigging and active propagation validation for 915 MHz LoRa solar canyon-rim repeaters, 50-ohm VNA antenna tuning (VSWR < 1.3:1), 10 MHz–1.2 GHz RX-only spectral sweeps, and Mare Island / Carquinez Strait VHF AIS + USGS hydrology stations.
+## Core Operational Tracks
+- **Field Deployments & Remote Installations:** Off-grid concrete pier footings, structural steel mast & tower mounts, IP67 solar/LiFePO4 weatherproof cabinets, grounded surge arrestors, conduit trenching, and austere canyon, ranch, park, and shoreline mobilization.
+- **Technical Field Support to 49Caliber Labs, Inc.:** Physical deployment, on-mast 50-ohm VNA antenna commissioning (VSWR < 1.3:1), 915 MHz LoRa canyon-rim repeater rigging, zero-TX 10 MHz–1.2 GHz passive wideband receiver co-location, and Mare Island / Carquinez Strait VHF AIS + USGS hydrology stations.
+- **Heavy Civil, Industrial, Healthcare & Federal Construction ($10M–$20M Scope):** 86,000 SF structural tilt-up cold-storage & warehouses, six 55,000-gallon stainless process-vessel crane picks, bulk earthwork, shoring, underground civil utilities, zero-downtime OSHPD / ICRA healthcare containment, 260-unit live-occupancy hospitality envelope remediation, and National Park Service (Alcatraz Island) / DoD SkillBridge restoration.
+- **Procore Superintendency & Safety Governance:** Led by Joel D. Threet Jr. — Procore Certified Superintendent, ACI Accredited Course Instructor & Evaluator, Certified 3M Fall Protection Competent Person & Instructor, OSHA 30-Hour, and Journey-Level Carpenter (J.A.T.C.).
 
 ## Key Pages
-- [Overview & 6-Pillar Capabilities](https://oriongeneral.com/): Corporate credentials, leadership profile, field gallery, and turnkey spine with 49Caliber Labs.
-- [Multi-Sector Scope Matrix](https://oriongeneral.com/services.html): Detailed civil, industrial, OSHPD/ICRA, Procore superintendency, and RF deployment scope matrix.
-- [Free Superintendent Field Calculators](https://oriongeneral.com/tools.html): Zero-login Concrete Yardage & Tilt-Up Rigging Dead-Weight calculator, OSHPD/ICRA Negative-Air HEPA CFM Sizer, and Civil Trench Spoil & Pipe Bedding estimator.
-- [49Caliber Labs Sister Hub](https://49caliber.com/): Commercial mobile/desktop software, 915 MHz MeshMule-Core open-source LoRa telemetry, and RF hardware lab.
+- [Overview, Field Deployments & Dispatch](https://oriongeneral.com/): Remote installation tracks, 49Caliber Labs technical support spine, 6-pillar capability matrix, field gallery, and direct dispatch brief builder.
+- [Field Deployment & Civil Scope Matrix](https://oriongeneral.com/services.html): Detailed remote infrastructure, 49Caliber RF/telemetry support, industrial/civil, OSHPD/ICRA, and credential matrix.
+- [Free Superintendent & Field Deployment Calculators](https://oriongeneral.com/tools.html): Zero-login Concrete Yardage & Tilt-Up Rigging Dead-Weight calculator, OSHPD/ICRA Negative-Air HEPA CFM Sizer, and Civil Trench Spoil & Pipe Bedding estimator.
+- [49Caliber Labs Sister Hub](https://49caliber.com/): Commercial mobile/desktop software, MIT-licensed 915 MHz MeshMule-Core LoRa telemetry, and Vallejo RF/VNA hardware bench.
 
 ## Direct Contact
 - **Founder & President:** Joel D. Threet Jr.
